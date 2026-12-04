@@ -2,8 +2,8 @@
 
 A clean, modern, and fully responsive 4-page corporate website built with semantic HTML5, CSS3, and vanilla JavaScript.
 
-- **Live Website (Vercel):https://task1-company-website.vercel.app/index.html
-- **GitHub Repository:https://github.com/Soniya1239/task1-company-website
+- Live Website (Vercel):https://task1-company-website.vercel.app/index.html
+- GitHub Repository:https://github.com/Soniya1239/task1-company-website
 - Google drive link:https://drive.google.com/drive/folders/1D9Vz9iuTb4KW-2jmriPwTvLqbQ2oOvDe?usp=drive_link
 
 ## Features
